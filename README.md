@@ -6,6 +6,12 @@ I hold an MSc in Digital Media & Computational Intelligence from Aristotle Unive
 (thesis: *Vision Transformer for Gesture Recognition from EMG Signals*, September 2024). My work centres on
 gesture recognition, efficient transformer inference and Unity/VR tooling.
 
+<p align="center">
+  <img src="assets/vr-gesture-trails.jpg" alt="Four in-VR views of hand-drawn gesture trails: S, e, D and infinity" width="720">
+  <br>
+  <em>Gestures drawn in VR, from our <a href="https://doi.org/10.1007/978-3-031-50075-6_26">VRGestures paper</a> (CGI 2023)</em>
+</p>
+
 ## Public projects
 
 - **[vr-gesture-recognition](https://github.com/GiorgosPapado/vr-gesture-recognition)** - Train VR controller gesture models in Python, export to ONNX, and run them in Unity (C#/ML.NET) or the browser (WebXR). Includes dataset tooling and baselines for a cleaned hand-gesture set (recordings not included).
