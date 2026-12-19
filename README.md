@@ -12,6 +12,7 @@ I hold an MSc in Digital Media & Computational Intelligence from Aristotle Unive
 
 - **[gpapadopoulos.dev](https://gpapadopoulos.dev)** - My personal site: production systems, experience, projects and publications.
 - **[vr-gesture-recognition](https://github.com/GiorgosPapado/vr-gesture-recognition)** - Train VR controller gesture models in Python, export to ONNX, and run them in Unity (C#/ML.NET) or the browser (WebXR). Includes dataset tooling and baselines for a cleaned hand-gesture set (recordings not included).
+- **[spatial-captioning](https://github.com/GiorgosPapado/spatial-captioning)** - A ViT + GPT-2 captioner trained on rule-generated spatial relations. It does not yet beat a class-pair baseline; the repo includes the results and a roadmap.
 - **[vit-thesis](https://github.com/GiorgosPapado/vit-thesis)** - Code for my MSc thesis: Vision Transformers vs. PCA+SVM for EMG gesture recognition. The repo does not reproduce the thesis numbers.
 - **[Tower-Defence](https://github.com/GiorgosPapado/Tower-Defence)** - A Unity 3D tower defence game with 8 waves and 3 turret types, plus a small builder AI trained with evolution strategies that doubles as a balance tester.
 
