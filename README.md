@@ -2,9 +2,11 @@
 
 Senior AI Engineer based in Thessaloniki, Greece.
 
+I build and ship LLM and RAG applications, computer vision and multimodal models, and the pipelines,
+services and infrastructure that keep them running.
+
 I hold an MSc in Digital Media & Computational Intelligence from Aristotle University of Thessaloniki
-(thesis: *Vision Transformer for Gesture Recognition from EMG Signals*, September 2024). My work centres on
-gesture recognition, efficient transformer inference and Unity/VR tooling.
+(thesis: *Vision Transformer for Gesture Recognition from EMG Signals*, September 2024).
 
 ## Public projects
 
