@@ -12,6 +12,7 @@ I hold an MSc in Digital Media & Computational Intelligence from Aristotle Unive
 
 - **[gpapadopoulos.dev](https://gpapadopoulos.dev)** - My personal site: production systems, experience, projects and publications.
 - **[spatial-vqa](https://github.com/GiorgosPapado/spatial-vqa-public)** - Visual question answering about spatial relations (BLIP), an independent extension of the SADAMB paper's pipeline, trained on rule-generated labels. Test macro exact match 0.545 against 0.301 from the question text alone; left/right is at chance.
+- **[edge-llm-greek](https://github.com/GiorgosPapado/edge-llm-greek)** - How far an offline Greek assistant (small LLM plus retrieval) can go on a phone. Early work: most results are from a desktop; the phone has had only short test runs.
 - **[vr-gesture-recognition](https://github.com/GiorgosPapado/vr-gesture-recognition)** - Train VR controller gesture models in Python, export to ONNX, and run them in Unity (C#/ML.NET) or the browser (WebXR). Includes dataset tooling and baselines for a cleaned hand-gesture set (recordings not included).
 - **[spatial-captioning](https://github.com/GiorgosPapado/spatial-captioning)** - A ViT + GPT-2 captioner trained on rule-generated spatial relations. It does not yet beat a class-pair baseline; the repo includes the results and a roadmap.
 - **[vit-thesis](https://github.com/GiorgosPapado/vit-thesis)** - Code for my MSc thesis: Vision Transformers vs. PCA+SVM for EMG gesture recognition. The repo does not reproduce the thesis numbers.
