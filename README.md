@@ -21,4 +21,4 @@ gesture recognition, efficient transformer inference and Unity/VR tooling.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/george-papadopoulos-a3419123a/)
+[Website](https://gpapadopoulos.dev) · [LinkedIn](https://www.linkedin.com/in/george-papadopoulos-a3419123a/)
