@@ -17,7 +17,15 @@ I hold an MSc in Digital Media & Computational Intelligence from Aristotle Unive
 - **[spatial-captioning](https://github.com/GiorgosPapado/spatial-captioning)** - A ViT + GPT-2 captioner trained on rule-generated spatial relations. It does not yet beat a class-pair baseline; the repo includes the results and a roadmap.
 - **[efficient-inference](https://github.com/GiorgosPapado/efficient-inference)** - Latency-aware subnet search for sEMG gesture recognition with a Once-for-All style transformer supernet. A small predictor estimates CPU latency with 3.9% mean error (5-fold CV, one laptop). Five sub-networks score 0.83-0.84 accuracy on 5 held-out subjects; single seed.
 - **[vit-thesis](https://github.com/GiorgosPapado/vit-thesis)** - Code for my MSc thesis: Vision Transformers vs. PCA+SVM for EMG gesture recognition. The repo does not reproduce the thesis numbers.
-- **[Tower-Defence](https://github.com/GiorgosPapado/Tower-Defence)** - A Unity 3D tower defence game with 8 waves and 3 turret types, plus a small builder AI trained with evolution strategies that doubles as a balance tester.
+- **[Tower-Defence](https://github.com/GiorgosPapado/Tower-Defence)** - A Unity 3D tower defence game with 8 waves, 3 turret types and a new low-poly look, plus a small builder AI trained with evolution strategies that doubles as a balance tester.
+
+## Tower Defence
+
+[![Gameplay: turrets firing on robot enemies](https://raw.githubusercontent.com/GiorgosPapado/Tower-Defence/main/docs/media/gameplay.gif)](https://github.com/GiorgosPapado/Tower-Defence)
+
+| Title screen | Turrets up close |
+|---|---|
+| ![Title screen](https://raw.githubusercontent.com/GiorgosPapado/Tower-Defence/main/docs/media/gallery/current/title.jpg) | ![Turrets up close, staged capture](https://raw.githubusercontent.com/GiorgosPapado/Tower-Defence/main/docs/media/gallery/current/03-turrets.jpg) |
 
 ## Contact
 
