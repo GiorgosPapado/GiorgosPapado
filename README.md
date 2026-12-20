@@ -1,4 +1,4 @@
-# Hi, I'm Georgios Papadopoulos
+# Hi, I'm Giorgos Papadopoulos
 
 Senior AI Engineer based in Thessaloniki, Greece.
 
