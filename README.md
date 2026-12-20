@@ -25,13 +25,18 @@ I hold an MSc in Digital Media & Computational Intelligence from Aristotle Unive
 - **[vit-thesis](https://github.com/GiorgosPapado/vit-thesis)** - Code for my MSc thesis: Vision Transformers vs. PCA+SVM for EMG gesture recognition. The repo does not reproduce the thesis numbers.
 - **[Tower-Defence](https://github.com/GiorgosPapado/Tower-Defence)** - A Unity 3D tower defence game with 8 waves, 3 turret types and a new low-poly look, plus a small builder AI trained with evolution strategies. On an earlier version it tied with a tuned hand-written strategy; the current version is not evaluated yet.
 
-## Tower Defence
+## Results at a glance
 
-[![Gameplay: turrets firing on robot enemies](https://raw.githubusercontent.com/GiorgosPapado/Tower-Defence/main/docs/media/gameplay.gif)](https://github.com/GiorgosPapado/Tower-Defence)
+| Project | Result | Case study |
+|---|---|---|
+| VR gestures | Test accuracy 0.92 on 24 gestures. Validation macro-F1 rose from 0.43 to 0.90 after finding that the joint "positions" never changed and switching to joint rotations | [read](https://gpapadopoulos.dev/work/vr-gestures.html) |
+| Spatial VQA | Exact match 0.545 vs 0.301 for question text alone; left/right at chance, so those questions go to a rule route | [read](https://gpapadopoulos.dev/work/spatial-vqa.html) |
+| Offline Greek assistant | Unanswerable questions still answered fell from 67% to 27% after calibrating the refusal score; Greeklish retrieval 1% → 96% by converting to Greek script first; 98 and 25 tokens/s on a phone | [read](https://gpapadopoulos.dev/work/edge-llm-greek.html) |
+| Efficient inference | Latency predictor error 3.9% vs 17.1% from parameter count; 0.83-0.84 accuracy on unseen people, under 3 ms on a laptop CPU | [read](https://gpapadopoulos.dev/work/efficient-inference.html) |
+| MSc thesis | ViT 0.83 vs PCA+SVM 0.62 on five gestures (thesis numbers, single run) | [read](https://gpapadopoulos.dev/work/vit-thesis.html) |
+| Tower Defence | Builder AI tied a tuned one-turret strategy, which exposed a balance problem in the game | [read](https://gpapadopoulos.dev/work/tower-defence.html) |
 
-| Title screen | Turrets up close |
-|---|---|
-| ![Title screen](https://raw.githubusercontent.com/GiorgosPapado/Tower-Defence/main/docs/media/gallery/current/title.jpg) | ![Turrets up close, staged capture](https://raw.githubusercontent.com/GiorgosPapado/Tower-Defence/main/docs/media/gallery/current/03-turrets.jpg) |
+[![Tower Defence gameplay: turrets firing on robot enemies](https://raw.githubusercontent.com/GiorgosPapado/Tower-Defence/main/docs/media/gameplay.gif)](https://github.com/GiorgosPapado/Tower-Defence)
 
 ## Contact
 
