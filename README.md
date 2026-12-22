@@ -40,4 +40,4 @@ I hold an MSc in Digital Media & Computational Intelligence from Aristotle Unive
 
 ## Contact
 
-[Website](https://gpapadopoulos.dev) · [LinkedIn](https://www.linkedin.com/in/george-papadopoulos-a3419123a/)
+[Website](https://gpapadopoulos.dev) · [LinkedIn](https://www.linkedin.com/in/giorgos-papadopoulos-a3419123a/)
