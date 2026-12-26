@@ -30,8 +30,8 @@ I hold an MSc in Digital Media & Computational Intelligence from Aristotle Unive
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/GiorgosPapado/vr-gesture-recognition"><img src="https://raw.githubusercontent.com/GiorgosPapado/vr-gesture-recognition/main/docs/images/gesture-trails.jpg" alt="Eight views of gestures drawn in VR, such as S, e, D and infinity" width="100%"></a><br>
-<b><a href="https://github.com/GiorgosPapado/vr-gesture-recognition">VR gestures</a></b>: 0.92 test accuracy on 24 hand gestures, with one or both hands. The picture is from the <a href="https://doi.org/10.1007/978-3-031-50075-6_26">VRGestures paper</a> and shows the separate set of controller gestures.
+<a href="https://github.com/GiorgosPapado/vr-gesture-recognition"><img src="assets/vr-hand-gestures.gif" alt="Hand skeletons drawn from real recordings: Grab with the left and right hand, then Zoom and Teleportation with both hands" width="100%"></a><br>
+<b><a href="https://github.com/GiorgosPapado/vr-gesture-recognition">VR gestures</a></b>: 0.92 test accuracy on 24 hand gestures: 11 for each hand and 2 for both hands. Recorded in Unity, hands-free: the voice commands "begin" and "stop" controlled each recording. Drawn from the <a href="https://doi.org/10.5281/zenodo.8027807">VRGestures dataset</a> (CC BY 4.0).
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/GiorgosPapado/spatial-vqa-public"><img src="https://raw.githubusercontent.com/GiorgosPapado/spatial-vqa-public/main/docs/images/results.png" alt="Bar charts: the model beats the baselines for above, below, behind and in front, and is at chance for left and right" width="100%"></a><br>
